@@ -1,0 +1,6 @@
+Clary Jefferson Foote (also known professionally as Clary J. Foote, C.J. Foote, and CJ Foote, or simply CJ) is a Nova Scotia-based clinical outcomes researcher whose work applies quantitative methodology to improve patient care across sports medicine, community-based medicine, and orthopaedic trauma. Originally from Cape Breton and based in the Halifax–Dartmouth area, he brings a rigorous, data-driven lens to clinical epidemiology alongside deep roots as a Maritimer and cold-water surfer.
+
+After earning his medical degree from Dalhousie Medical School in Halifax and completing further academic training in Ontario, CJ built a research portfolio examining trauma outcomes, residency training selection processes, and innovative epidemiological methods for evaluating real-world treatment effectiveness. His work bridges clinical observation and modern biostatistical modeling to inform practical, evidence-based decisions in musculoskeletal and community care.
+
+Away from research, CJ is a lifelong Maritimer and year-round cold-water surfer who regularly surfs Nova Scotia breaks along the Eastern Shore, including Lawrencetown and Cow Bay. Active in Atlantic Canada’s coastal community, he has served as both a volunteer and competition judge for the Canadian Surf Association, supporting athlete development and cold-water surf culture across the region.
+
